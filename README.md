@@ -1,52 +1,80 @@
-# 🛍️ Retail Sales Analysis | Python + Power BI
 
-This project analyzes retail sales performance using **Python** for data cleaning and **Power BI** for interactive visualization and insights.
+---
+# Retail Sales & Discount Impact Analysis 📊
+
+## Project Overview
+This project analyzes retail sales performance to identify revenue trends, profitability drivers, and the impact of discounting on profit margins. The analysis combines **Python for data processing**, **Excel for validation**, and **Power BI for interactive dashboards**, simulating a real-world business analytics workflow.
 
 ---
 
-## 📊 Project Overview
-The goal of this project is to understand customer behavior, identify sales trends, and uncover actionable business insights.
-
-**Key Objectives:**
-- Clean and explore raw retail sales data using Python.
-- Build an interactive Power BI dashboard.
-- Generate insights to improve customer retention and marketing strategies.
+## Objectives
+- Analyze overall sales and profitability performance
+- Identify top-performing product categories and regions
+- Evaluate how discounts affect profit across categories
+- Build an executive-level dashboard with actionable insights
 
 ---
 
-## 🧠 Tech Stack
-- **Python:** pandas, numpy, matplotlib, seaborn
-- **Power BI:** DAX,dashboard design
+## Tools & Technologies
+- **Python**: Pandas, NumPy (data cleaning, feature engineering)
+- **Excel**: Data validation, pivot tables
+- **Power BI**: KPIs, interactive dashboards, slicers, visual storytelling
 
 ---
 
-## 🔍 Key Insights
-- Total Revenue: **$456K**
-- Orders: **1K**
-- Customers: **1K**
-- Top Product Categories: Electronics, Clothing, Beauty (almost equal revenue share)
-- Customer Age: 34–51 most active
-- Gender: Balanced sales between male and female customers
+## Dataset Description
+The dataset contains retail transaction data including:
+- Order Date, Month
+- Product Category (Beauty, Clothing, Electronics)
+- Region (North, South, East, West)
+- Sales, Profit, Discount, Profit Margin
 
 ---
 
-## 💡 Recommendations
-- Target marketing campaigns for customers aged **18–35**.
-- Offer discounts during slow sales periods.
-- Track customer retention rate to improve loyalty.
+## Key Analysis Steps
+1. Cleaned and transformed raw data using Python (handled dates, discounts, profit calculations)
+2. Created new metrics such as **Profit Margin** and **Discount-adjusted Profit**
+3. Validated results using Excel pivot tables
+4. Built a two-page Power BI dashboard:
+   - **Sales Overview** (KPIs, trends, category & region performance)
+   - **Discount Impact Analysis** (Discount vs Profit scatter analysis)
 
 ---
+
+## Key Insights
+- Achieved **~456K in total sales** with a **~20% overall profit margin**
+- **Clothing** emerged as the most stable and profitable category
+- **Electronics** showed high sales but strong sensitivity to discounting
+- **South and West regions** contributed the highest profits
+- Higher discounts consistently reduced profitability, especially in high-value products
+
+---
+
+## Dashboard Features
+- KPI Cards: Total Sales, Total Profit, Profit Margin
+- Line Chart: Sales Trend Over Time
+- Bar Charts: Profit by Category and Region
+- Scatter Plot: Discount vs Profit by Category
+- Interactive slicers for Date, Region, and Product Category
+
+---
+
+## Conclusion
+This project demonstrates an end-to-end analytics workflow, focusing on transforming raw data into business-ready insights and presenting them through an interactive, decision-focused dashboard.
+
+---
+
+## Author
+**[Chandraveer Baghel]**  
+MCA | Aspiring Data / Business Analyst
+
+
 
 ## 📁 Files Included
-- `retailSales.ipynb` → Python data cleaning and EDA  
-- `Retail.pbix` → Power BI interactive dashboard  
-- `retial.csv` → Dateset
-
----
+- `Retail_Sales_Analysis.ipynb` → Python data cleaning and EDA  
+- `retail_sales.pbix` → Power BI interactive dashboard  
+- `retail_sales.csv` → Dataset
 
 
 
----
 
-### 📫 Contact
-Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/mohammad-abed-al-rahim-232959377/)
